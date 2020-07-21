@@ -1,5 +1,3 @@
-# Welcome to the visin2020 wiki!
-
 # Data Banyak Kecamatan Kalimantan Timur Pada Tahun 2015
 
 Berikut adalah source code yang ditambahkan pada **data.json**
