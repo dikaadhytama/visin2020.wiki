@@ -28,5 +28,10 @@ Dalam pembuatan sebuah chart (diagram) agar data dapat mudah di pahami berikan j
 
 Setelah data berhasil dimasukkan maka harus di lakukan pengujian terlebih dahulu untuk memastikan data berhasil ditampilkan sekaligus menghindari kesalahan saat push pada repository. Setelah data berhasil di tampilkan data dapat di push ke repository yang telah tersedia.
 
-Berikut hasil dari Visualisasi Data Banyak Kecamatan Kalimantan Timur Pada Tahun 2015
+Berikut hasil dari Visualisasi Data Banyak Kecamatan Kalimantan Timur Pada Tahun 2015.
 Data keseluruhan MapLinker dapat dilihat pada [MapLinker](https://whoisarvian.github.io/maplinker.github.io/)
+
+![image](https://user-images.githubusercontent.com/43957406/88146873-081f0000-cc2f-11ea-9ab2-4c40accacc6b.png)
+
+## Tampilan Grafik Data Banyak Kecamatan Kalimantan Timur Pada Tahun 2015
+![image](https://user-images.githubusercontent.com/43957406/88146719-d0b05380-cc2e-11ea-8b2f-7be54b15dba1.png)
